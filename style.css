@@ -1,0 +1,480 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f5f8fd;
+    color: #172b4d;
+}
+
+/* Navbar */
+header {
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+}
+
+.navbar {
+    max-width: 1150px;
+    margin: auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #123b70;
+    font-size: 27px;
+}
+
+.logo span {
+    color: #3985dc;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 28px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #34445e;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #3985dc;
+}
+
+.nav-button, .search-box button {
+    background: #246bc0;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 7px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+}
+
+/* Hero */
+.hero {
+    background: linear-gradient(120deg, #123b70, #347fd0);
+    color: white;
+    padding: 90px 20px;
+    text-align: center;
+}
+
+.tagline {
+    color: #c8e2ff;
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.25;
+}
+
+.hero h1 span {
+    color: #a9d5ff;
+}
+
+.hero-text {
+    margin: 20px auto;
+    max-width: 570px;
+    line-height: 1.7;
+    color: #e4efff;
+}
+
+.search-box {
+    background: white;
+    padding: 7px;
+    border-radius: 9px;
+    max-width: 550px;
+    margin: 30px auto 0;
+    display: flex;
+}
+
+
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    outline: none;
+    padding: 12px;
+    font-size: 15px;
+    background: #FFFFFF;
+    color: #000000;
+}
+
+.search-box input::placeholder {
+    color: #666666;
+    opacity: 1;
+}
+
+
+
+.search-box button {
+    padding: 12px 25px;
+}
+
+/* Common Sections */
+.section {
+    max-width: 1150px;
+    margin: auto;
+    padding: 65px 20px;
+    text-align: center;
+}
+
+.section h2, .about h2 {
+    font-size: 30px;
+    color: #123b70;
+}
+
+.section-text {
+    color: #718096;
+    margin: 12px 0 35px;
+}
+
+/* Bootstrap Subject Grid */
+
+.subject-grid {
+    margin-top: 20px;
+    height: 100%;
+}
+
+.subject-card {
+    background: white;
+    padding: 30px 15px;
+    border-radius: 12px;
+    font-size: 30px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+}
+
+.subject-card h3 {
+    font-size: 17px;
+    margin-top: 12px;
+}
+
+/* Notes */
+.notes-section {
+    max-width: 1150px;
+}
+
+.notes-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.note-card {
+    background: white;
+    text-align: left;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+}
+
+.pdf-icon {
+    background: #e7f1ff;
+    color: #246bc0;
+    display: inline-block;
+    padding: 12px 18px;
+    border-radius: 7px;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+.note-card h3 {
+    margin-bottom: 12px;
+}
+
+.note-card p, .note-card span {
+    display: block;
+    color: #718096;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.download-btn {
+    margin-top: 12px;
+    padding: 10px 18px;
+    border: none;
+    background: #246bc0;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.no-results {
+    color: #c0392b;
+    margin-top: 20px;
+}
+
+/* About */
+.about {
+    background: #e7f1ff;
+    padding: 55px 20px;
+    text-align: center;
+}
+
+.about p {
+    max-width: 650px;
+    margin: 20px auto 0;
+    line-height: 1.8;
+    color: #52647b;
+}
+
+/* Footer */
+footer {
+    background: #102f56;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    font-size: 14px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .navbar {
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-button {
+        display: none;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .subject-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .notes-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* Sage Green & Cream Theme */
+
+body {
+    background: #F7F5EC;
+    color: #344E41;
+}
+
+/* Header */
+header {
+    background: #FFFDF5;
+}
+
+.logo {
+    color: #344E41;
+}
+
+.logo span {
+    color: #6F8F72;
+}
+
+.nav-links a {
+    color: #526B57;
+}
+
+.nav-links a:hover {
+    color: #6F8F72;
+}
+
+/* Buttons */
+.nav-button,
+.search-box button {
+    background: #6F8F72;
+    color: white;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(120deg, #344E41, #6F8F72);
+    color: white;
+}
+
+.tagline {
+    color: #E5EBDD;
+}
+
+.hero h1 span {
+    color: #DCE8D5;
+}
+
+.hero-text {
+    color: #F0F3EA;
+}
+
+/* Section Headings */
+.section h2,
+.about h2 {
+    color: #344E41;
+}
+
+/* Subject Cards */
+.subject-card {
+    background: #FFFDF5;
+    color: #344E41;
+    border: 1px solid #E0E6D9;
+}
+
+/* Notes Cards */
+.note-card {
+    background: #FFFDF5;
+    color: #344E41;
+    border: 1px solid #E0E6D9;
+}
+
+.pdf-icon {
+    background: #E8EDE3;
+    color: #6F8F72;
+}
+
+.download-btn {
+    background: #6F8F72;
+    color: white;
+}
+
+/* About Section */
+.about {
+    background: #E8EDE3;
+}
+
+.about p {
+    color: #526B57;
+}
+
+/* Footer */
+footer {
+    background: #344E41;
+    color: white;
+}
+
+/* Subject Grid */
+.subject-grid {
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+}
+/* Button Hover Effects */
+
+.nav-button,
+.search-box button,
+.download-btn {
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.nav-button:hover,
+.search-box button:hover,
+.download-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.20);
+}
+/* Dark Forest Green Theme */
+
+body {
+    background: #26382F;
+    color: #F7F5EC;
+}
+
+/* Header */
+header {
+    background: #F7F5EC;
+}
+
+/* Section Headings */
+.section h2,
+.about h2 {
+    color: #F7F5EC;
+}
+
+/* Section Description */
+.section-text {
+    color: #D5DED3;
+}
+
+/* Subject Cards */
+.subject-card {
+    background: #F7F5EC;
+    color: #344E41;
+    border: 1px solid #6F8F72;
+}
+
+/* Notes Cards */
+.note-card {
+    background: #F7F5EC;
+    color: #344E41;
+    border: 1px solid #6F8F72;
+}
+
+/* About Section */
+.about {
+    background: #344E41;
+}
+
+.about p {
+    color: #E5EBDD;
+}
+
+/* Footer */
+footer {
+    background: #192820;
+}
+
+/* Button Hover */
+.nav-button:hover,
+.search-box button:hover,
+.download-btn:hover {
+    background: #344E41;
+    color: white;
+    transform: translateY(-5px) scale(1.04);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+}
+/* Subject Card Hover Effect */
+
+.subject-card {
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.subject-card:hover {
+    transform: translateY(-7px);
+    background: #DCE8D5;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    border: 1px solid #6F8F72;
+}
+.subject-card h3 {
+    color: #26382F;
+    font-weight: 600;
+}
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.nav-actions span {
+    color: #2f5d50;
+    font-size: 15px;
+    font-weight: 600;
+}
